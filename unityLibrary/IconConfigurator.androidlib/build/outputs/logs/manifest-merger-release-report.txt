@@ -1,0 +1,17 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml:2:1-115
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml:2:1-115
+	package
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml:2:70-112
+		INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml:2:11-69
+uses-sdk
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/IconConfigurator.androidlib/AndroidManifest.xml

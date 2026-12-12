@@ -1,0 +1,47 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:2:1-11:12
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:2:1-11:12
+	package
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:3:11-63
+		INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:4:5-71
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:4:22-68
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:5:5-80
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:5:22-77
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:7:22-73
+uses-permission#android.permission.BLUETOOTH
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:8:5-95
+	android:maxSdkVersion
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:8:66-92
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:8:22-65
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:9:22-73
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml:10:22-74
+uses-sdk
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml
+INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/juneharm/Project/jhchase2-gradle.vibelab-staging/unityLibrary/PicoVoice.androidlib/AndroidManifest.xml
