@@ -10,6 +10,4 @@
 *.apk
 local.properties
 *_BurstDebugInformation_DoNotShip/
-
-# local Android library intermediates
 unityLibrary/*.androidlib/build/
